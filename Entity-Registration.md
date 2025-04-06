@@ -44,13 +44,18 @@ This registers the following interfaces:
 
 ## 🧩 Supporting Custom Interfaces
 
-EntityAxis supports services that implement custom interfaces like this:
+EntityAxis fully supports services that implement **custom command and query contracts**, allowing you to define rich, domain-specific interfaces without sacrificing the benefits of generic CRUD operations.
 
 ```csharp
-public interface IProductCommandService : ICommandService<Product, Guid> { }
+public interface IProductCommandService : ICommandService<Product, Guid>
+{
+    Task DeactivateProductAsync(Guid id);
+}
 ```
 
-As long as your custom interface inherits from the generic interface (`ICommandService<TEntity, TKey>` or `IQueryService<TEntity, TKey>`), it will be properly discovered and registered.
+As long as your custom interface inherits from the appropriate generic interface (`ICommandService<TEntity, TKey>` or `IQueryService<TEntity, TKey>`), EntityAxis will automatically detect and register it during service scanning.
+
+> 💡 This approach gives you the best of both worlds: generic infrastructure for common operations and custom contracts for specialized business logic — all discoverable and injectable through a consistent registration model.
 
 ---
 
