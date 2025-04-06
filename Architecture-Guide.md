@@ -12,7 +12,7 @@ EntityAxis follows these key design principles:
 - **Composable Services**: Use only the layers you need (e.g., use MediatR without EF Core, or use validation without commands).
 - **Testability**: All components are easily mockable and testable with minimal setup.
 
-## 📦 Typical Integration Layers
+## Typical Integration Layers
 
 EntityAxis is composed of multiple NuGet packages. These packages are designed to plug into your layers based on responsibilities:
 
