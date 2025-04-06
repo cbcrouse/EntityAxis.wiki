@@ -13,9 +13,19 @@ Install the core libraries via NuGet. These are modular, so you can install only
 ```bash
 dotnet add package EntityAxis.Abstractions
 dotnet add package EntityAxis.MediatR
+dotnet add package EntityAxis.MediatR.Registration
 dotnet add package EntityAxis.Registration
 dotnet add package EntityAxis.EntityFramework
 ```
+
+> 💡 **Where to install?**  
+> If you're following Clean Architecture:
+>
+> - `EntityAxis.Abstractions` goes in your **Domain** or **Application** project.
+> - `EntityAxis.MediatR` belongs in your **Application** project.
+> - `EntityAxis.MediatR.Registration`, `EntityAxis.Registration`, and `EntityAxis.EntityFramework` belong in your **Infrastructure** project.
+
+For a deeper explanation of layer boundaries and best practices, see the [Architecture Guide](./Architecture-Guide).
 
 ## 🧱 Project Setup
 
@@ -27,6 +37,37 @@ EntityAxis encourages a layered architecture. Here's a typical structure:
 - `Presentation`: Web API, Blazor, or Console apps consuming application logic.
 
 EntityAxis packages are designed to slot into the **Application** and **Infrastructure** layers.
+
+## 🛠️ Full Sample Configuration
+
+In a console app, your full setup might look like this:
+
+```csharp
+var host = Host.CreateDefaultBuilder(args)
+    .ConfigureServices((context, services) =>
+    {
+        // Register in-memory DbContext
+        services.AddDbContextFactory<ProductDbContext>(options =>
+        {
+            options.UseInMemoryDatabase("ProductDb");
+        });
+
+        // Register AutoMapper
+        services.AddAutoMapper(typeof(ProductProfile).Assembly);
+
+        // Register command/query services
+        services.AddEntityAxisCommandAndQueryServicesFromAssembly<ProductCommandService>();
+
+        // Register MediatR handlers and validators
+        services.AddMediatR(config => config.RegisterServicesFromAssemblies(AppDomain.CurrentDomain.GetAssemblies()));
+        services.AddEntityAxisHandlers<ProductCreateModel, ProductUpdateModel, Product, int>();
+
+        // Register FluentValidation validators and behavior
+        services.AddTransient(typeof(IPipelineBehavior<,>), typeof(RequestValidationBehavior<,>));
+        services.AddValidatorsFromAssemblyContaining(typeof(ProductUpdateModelValidator));
+    })
+    .Build();
+```
 
 ## ✍️ Defining Your Entity
 
