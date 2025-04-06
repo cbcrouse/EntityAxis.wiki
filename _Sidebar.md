@@ -13,7 +13,7 @@
 - [MediatR Integration](MediatR-Integration)
 
 ## 🧪 Testing
-- [Testing Strategies](Testing-Considerations)
+- [Testing Strategies](Testing-Strategies)
 
 ## 🧱 Extensibility
 - [Extending the Library](Extending-the-Library)
