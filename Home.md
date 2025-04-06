@@ -44,7 +44,7 @@ The rest of the wiki is organized as follows:
 - [MediatR Integration](MediatR-Integration): Generic handlers and validators
 - [Entity Registration](Entity-Registration): Registering your services
 - [Validators and Exceptions](Validators-and-Exceptions): Built-in validation strategies
-- [Testing and Mocks](Testing-and-Mocks): Test utilities and patterns
+- [Testing Strategies](Testing-Strategies): Testing guidance for consumers of the library
 - [Extending the Library](Extending-the-Library): Customization and advanced use
 
 ---
