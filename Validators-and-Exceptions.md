@@ -1,0 +1,1 @@
+Covers built-in validators (e.g., `CreateEntityValidator`) and exceptions like `EntityNotFoundException`.
