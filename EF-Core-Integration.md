@@ -197,4 +197,4 @@ This provides realistic database behavior while keeping test runs isolated and r
 - [Command & Query Abstractions](./Command-&-Query-Abstractions)
 - [Entity Registration](./Entity-Registration)
 - [Validators and Exceptions](./Validators-and-Exceptions)
-- [MediatR Integration](./MediatR-Integration) — Configure EntityAxis handlers and validators with MediatR.
+- [MediatR Integration](./MediatR-Integration)
