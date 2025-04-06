@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to **EntityAxis** — a set of libraries that simplify building clean, modular, and testable applications using CQRS, MediatR, EF Core, and FluentValidation.
 
 This guide walks you through setting up your project to consume the EntityAxis libraries and use them effectively.
