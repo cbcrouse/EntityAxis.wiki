@@ -2,7 +2,7 @@ EntityAxis provides flexible, fluent APIs to register your entities and their se
 
 ---
 
-## 🔧 Command Service Registration
+## ✍️ Command Service Registration
 
 Use `AddEntityAxisCommandService` to register a service that supports create, update, and delete operations:
 
