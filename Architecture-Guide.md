@@ -30,8 +30,8 @@ EntityAxis is composed of multiple NuGet packages. These packages are designed t
 
 ## 📚 See Also
 
-- [Getting Started](./Getting-Started) — Quick steps to integrate EntityAxis into your project.
-- [Command & Query Abstractions](./Command-&-Query-Abstractions) — Learn about the generic interfaces and how to implement them.
-- [EF Core Integration](./EF-Core-Integration) — How to use EntityAxis with EF Core for persistence.
-- [Entity Registration](./Entity-Registration) — Auto-register services and handlers using conventions.
-- [MediatR Integration](./MediatR-Integration) — Configure EntityAxis handlers and validators with MediatR.
+- [Getting Started](./Getting-Started) — Quick steps to integrate EntityAxis.
+- [Command & Query Abstractions](./Command-&-Query-Abstractions) — Learn about the core service contracts.
+- [Entity Registration](./Entity-Registration) — How to register your services and handlers.
+- [EF Core Integration](./EF-Core-Integration) — For persistence implementation.
+- [MediatR Integration](./MediatR-Integration) — For implementing handlers and validators.
