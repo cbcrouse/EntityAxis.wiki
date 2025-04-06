@@ -107,6 +107,7 @@ public class DatabaseFixture : IAsyncLifetime
 
 ## 📚 See Also
 
-- [EF Core Integration](./EF-Core-Integration)
-- [MediatR Integration](./MediatR-Integration)
 - [Validators and Exceptions](./Validators-and-Exceptions)
+- [MediatR Integration](./MediatR-Integration)
+- [EF Core Integration](./EF-Core-Integration)
+- [Extending the Library](./Extending-the-Library)
