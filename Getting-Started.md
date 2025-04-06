@@ -38,6 +38,36 @@ EntityAxis encourages a layered architecture. Here's a typical structure:
 
 EntityAxis packages are designed to slot into the **Application** and **Infrastructure** layers.
 
+## ✍️ Defining Your Entity
+
+Create an entity that implements `IEntityId<TKey>`:
+
+```csharp
+public class Product : IEntityId<Guid>
+{
+    public Guid Id { get; set; }
+    public string Name { get; set; } = string.Empty;
+}
+```
+
+## ✅ Registering Services
+
+You can register all core services using a fluent extension:
+
+```csharp
+services.AddEntityAxisCommandService<IProductCommandService, ProductService, Product, Guid>();
+services.AddEntityAxisQueryService<IProductQueryService, ProductService, Product, Guid>();
+services.AddEntityAxisHandlers<ProductCreateModel, ProductUpdateModel, Product, Guid>();
+```
+
+For automatic registration by convention:
+
+```csharp
+services.AddEntityAxisCommandAndQueryServicesFromAssembly<ProductService>();
+```
+
+This scans for any service implementing `ICommandService<,>` or `IQueryService<,>` and registers all related interfaces.
+
 ## 🛠️ Full Sample Configuration
 
 In a console app, your full setup might look like this:
@@ -68,36 +98,6 @@ var host = Host.CreateDefaultBuilder(args)
     })
     .Build();
 ```
-
-## ✍️ Defining Your Entity
-
-Create an entity that implements `IEntityId<TKey>`:
-
-```csharp
-public class Product : IEntityId<Guid>
-{
-    public Guid Id { get; set; }
-    public string Name { get; set; } = string.Empty;
-}
-```
-
-## ✅ Registering Services
-
-You can register all core services using a fluent extension:
-
-```csharp
-services.AddEntityAxisCommandService<IProductCommandService, ProductService, Product, Guid>();
-services.AddEntityAxisQueryService<IProductQueryService, ProductService, Product, Guid>();
-services.AddEntityAxisHandlers<ProductCreateModel, ProductUpdateModel, Product, Guid>();
-```
-
-For automatic registration by convention:
-
-```csharp
-services.AddEntityAxisCommandAndQueryServicesFromAssembly<ProductService>();
-```
-
-This scans for any service implementing `ICommandService<,>` or `IQueryService<,>` and registers all related interfaces.
 
 ## ⚠️ Version Compatibility Notice
 
