@@ -89,7 +89,7 @@ EntityAxis will discover any class that implements `ICommandService<,>` or `IQue
 
 ---
 
-## See Also
+## 📚 See Also
 
 - [Command & Query Abstractions](./Command-&-Query-Abstractions)
 - [Getting Started](./Getting-Started)
