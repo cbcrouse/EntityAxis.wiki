@@ -216,3 +216,4 @@ This ensures that your custom handler takes precedence while leaving the rest of
 - [EF Core Integration](./EF-Core-Integration)
 - [MediatR Integration](./MediatR-Integration)
 - [Entity Registration](./Entity-Registration)
+- [Testing Strategies](./Testing-Strategies)
