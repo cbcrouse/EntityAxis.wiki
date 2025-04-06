@@ -1,5 +1,3 @@
-# 🧱 Architecture Guide
-
 EntityAxis is designed to work well in layered, modular systems by providing abstractions for command and query operations, validation, mapping, and integration with MediatR and EF Core.
 
 While EntityAxis works especially well within Clean Architecture, it doesn't force a specific structure. You can integrate it into any architecture where you want consistent, testable handling of CRUD operations.
