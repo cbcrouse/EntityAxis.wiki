@@ -1,5 +1,3 @@
-# Entity Registration
-
 EntityAxis provides flexible, fluent APIs to register your entities and their services using dependency injection. This simplifies your setup, promotes consistency, and enables automatic handler and validator discovery.
 
 ---
