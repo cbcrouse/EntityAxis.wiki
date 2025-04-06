@@ -194,7 +194,7 @@ This provides realistic database behavior while keeping test runs isolated and r
 
 ## 📚 See Also
 
-- [Command & Query Abstractions](./Command-&-Query-Abstractions)
 - [Entity Registration](./Entity-Registration)
-- [Validators and Exceptions](./Validators-and-Exceptions)
+- [Command & Query Abstractions](./Command-&-Query-Abstractions)
 - [MediatR Integration](./MediatR-Integration)
+- [Testing Strategies](./Testing-Strategies)
