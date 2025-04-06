@@ -1,0 +1,1 @@
+Explains how EntityAxis fits into Clean Architecture, and what layers it supports.
