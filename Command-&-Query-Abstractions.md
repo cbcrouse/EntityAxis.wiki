@@ -90,7 +90,7 @@ public interface IQueryService<TEntity, TKey> :
 
 ## 📚 See Also
 
-- [EF Core Integration](./EF-Core-Integration)
-- [MediatR Integration](./MediatR-Integration)
 - [Entity Registration](./Entity-Registration)
+- [MediatR Integration](./MediatR-Integration)
+- [EF Core Integration](./EF-Core-Integration)
 - [Validators and Exceptions](./Validators-and-Exceptions)
